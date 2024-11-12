@@ -1,4 +1,4 @@
-*Documentation for the version v2.2.0*
+*Valid documentation for the version v2.2.0*
 
 # Usage
 **Indicate which takes precedence: the command line arguments or the .versionize file.**
