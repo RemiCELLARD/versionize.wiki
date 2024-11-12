@@ -132,21 +132,21 @@ Descrption here
 ## Changelog section
 ### Type
 - Name `Type` ( `string` )
-- Default value : ``
+- Default value : `null`
 - Description :
 Description here
 
 
 ### Section
 - Name `Section` ( `string` )
-- Default value : ``
+- Default value : `null`
 - Description :
 Description here
 
 
 ### Hidden
 - Name `Hidden` ( `bool` )
-- Default value : ``
+- Default value : nothing
 - Description :
 Description here
 
