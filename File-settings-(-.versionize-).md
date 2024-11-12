@@ -5,21 +5,21 @@
 - Default value
 - (example of what we can do with / how to use it)
 
-# General
-- Silent
-- DryRun
-- ReleaseAs
-- SkipDirty
-- SkipCommit
-- SkipTag
-- SkipChangelog
-- TagOnly
-- IgnoreInsignificantCommits
-- ExitInsignificantCommits
-- FirstParentOnlyCommits
-- CommitSuffix
-- Prerelease
-- AggregatePrereleases
+# General options
+## Silent
+## DryRun
+## ReleaseAs
+## SkipDirty
+## SkipCommit
+## SkipTag
+## SkipChangelog
+## TagOnly
+## IgnoreInsignificantCommits
+## ExitInsignificantCommits
+## FirstParentOnlyCommits
+## CommitSuffix
+## Prerelease
+## AggregatePrereleases
 
 # CommitParserOptions
 *(What is the purpose of this parameter ?? I don't know what it does for me.)*
