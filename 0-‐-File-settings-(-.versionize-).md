@@ -7,19 +7,109 @@
 
 # General options
 ## Silent
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
 ## DryRun
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
 ## ReleaseAs
+- Name : `` ( `string` )
+- Default value : `null`
+- Description :
+Descrption here
+
+
 ## SkipDirty
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
 ## SkipCommit
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
 ## SkipTag
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
 ## SkipChangelog
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
 ## TagOnly
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
 ## IgnoreInsignificantCommits
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
 ## ExitInsignificantCommits
-## FirstParentOnlyCommits
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
 ## CommitSuffix
+- Name : `` ( `string` )
+- Default value : `null`
+- Description :
+Descrption here
+
+
 ## Prerelease
+- Name : `` ( `string` )
+- Default value : `null`
+- Description :
+Descrption here
+
+
 ## AggregatePrereleases
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
+## FirstParentOnlyCommits
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
+
+## Sign
+- Name : `` ( `bool` )
+- Default value : `False`
+- Description :
+Descrption here
+
 
 # CommitParserOptions
 *(What is the purpose of this parameter ?? I don't know what it does for me.)*
