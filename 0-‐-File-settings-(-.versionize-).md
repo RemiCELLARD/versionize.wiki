@@ -130,9 +130,27 @@ Descrption here
 - LinkTemplates
 
 ## Changelog section
-- Type
-- Section
-- Hidden
+### Type
+- Name `Type` ( `string` )
+- Default value : ``
+- Description :
+Description here
+
+
+### Section
+- Name `Section` ( `string` )
+- Default value : ``
+- Description :
+Description here
+
+
+### Hidden
+- Name `Hidden` ( `bool` )
+- Default value : ``
+- Description :
+Description here
+
+
 
 ## Changelog template (add reference to your workitems, issues, PR, ...)
 *Describe how it's work and when we have to use it*
