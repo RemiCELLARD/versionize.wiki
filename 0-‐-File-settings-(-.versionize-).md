@@ -7,105 +7,105 @@
 
 # General options
 ## Silent
-- Name : `` ( `bool` )
+- Name : `Silent` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## DryRun
-- Name : `` ( `bool` )
+- Name : `DryRun` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## ReleaseAs
-- Name : `` ( `string` )
+- Name : `ReleaseAs` ( `string` )
 - Default value : `null`
 - Description :
 Descrption here
 
 
 ## SkipDirty
-- Name : `` ( `bool` )
+- Name : `SkipDirty` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## SkipCommit
-- Name : `` ( `bool` )
+- Name : `SkipCommit` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## SkipTag
-- Name : `` ( `bool` )
+- Name : `SkipTag` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## SkipChangelog
-- Name : `` ( `bool` )
+- Name : `SkipChangelog` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## TagOnly
-- Name : `` ( `bool` )
+- Name : `TagOnly` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## IgnoreInsignificantCommits
-- Name : `` ( `bool` )
+- Name : `IgnoreInsignificantCommits` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## ExitInsignificantCommits
-- Name : `` ( `bool` )
+- Name : `ExitInsignificantCommits` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## CommitSuffix
-- Name : `` ( `string` )
+- Name : `CommitSuffix` ( `string` )
 - Default value : `null`
 - Description :
 Descrption here
 
 
 ## Prerelease
-- Name : `` ( `string` )
+- Name : `Prerelease` ( `string` )
 - Default value : `null`
 - Description :
 Descrption here
 
 
 ## AggregatePrereleases
-- Name : `` ( `bool` )
+- Name : `AggregatePrereleases` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## FirstParentOnlyCommits
-- Name : `` ( `bool` )
+- Name : `FirstParentOnlyCommits` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
 
 
 ## Sign
-- Name : `` ( `bool` )
+- Name : `Sign` ( `bool` )
 - Default value : `False`
 - Description :
 Descrption here
