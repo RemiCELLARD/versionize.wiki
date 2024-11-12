@@ -1,9 +1,4 @@
-*Write details about properties :*
-- Property name
-- Description
-- Type of property (bool, string, nothing, ...)
-- Default value
-- (example of what we can do with / how to use it)
+Documentation for the version v2.2.0
 
 # General options
 ## Silent
