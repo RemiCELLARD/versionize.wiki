@@ -1,4 +1,4 @@
-Documentation for the version v2.2.0
+*Valid documentation for the version v2.2.0*
 
 # General options
 ## Silent
